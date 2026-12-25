@@ -1,6 +1,6 @@
 # Eidolon: What Does One Mesh Look Like Across Seven Garment Stages?
 
-A digital couture and material physics atelier: a single plane mesh carries a garment through Thread, Pattern, Panel, Seam, Drape, Silhouette and Runway with one vertex shader, and switching fabric swatches changes both color and drape physics, not just a tint.
+A digital couture and material physics atelier: a single plane mesh carries a garment through Thread, Pattern, Panel, Seam, Drape, Silhouette and Runway with one vertex shader, and switching fabric swatches changes both color and drape physics.
 
 - Live demo: https://mrrishit909.github.io/projects/eidolon/demo/
 - Case study: https://mrrishit909.github.io/projects/eidolon/
